@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-jose
+slowapi
+duckduckgo-search
+google-generativeai
+python-dotenv
